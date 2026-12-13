@@ -1,304 +1,126 @@
 <!doctype html>
-<html lang="en" data-theme="cobalt">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Stayfold · The AI operations platform for short-term rental managers</title>
-    <meta name="description" content="Stayfold is an AI operations platform for holiday-home and short-term rental managers, custom-built around your portfolio and connected to the booking channels and tools you already use." />
-    <meta property="og:title" content="Stayfold · AI operations, custom-built around your portfolio" />
-    <meta property="og:description" content="Guest inbox, AI coach, voice receptionist, ops command centre, reporting, turnovers, pricing, payments and owner growth in one platform." />
-    <meta name="theme-color" content="#2563EB" />
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232563EB'/%3E%3Cpath d='M9 20.5c2.2 1.6 4.4 2.3 7 2.3 3.3 0 5.6-1.6 5.6-4.1 0-5.4-11.5-2.8-11.5-8.6C10.1 7.6 12.4 6 15.7 6c2.2 0 4.3.6 6 1.8' stroke='white' stroke-width='2.6' fill='none' stroke-linecap='round'/%3E%3C/svg%3E" />
+    <title>Stayfold · Property operations software, built around how you run</title>
+    <meta name="description" content="Stayfold runs the guest inbox, AI reply training, a voice receptionist, turnovers, pricing checks, payment receipting and reporting as one system, wired to the channels and PMS you already use." />
+    <meta property="og:title" content="Stayfold · Property operations software, built around how you run" />
+    <meta property="og:description" content="One system for guest messages, AI training, phone cover, turnovers, pricing, payments and reporting. Configured per company." />
+    <meta name="theme-color" content="#111113" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='3' fill='%23111113'/%3E%3Crect x='8' y='9' width='16' height='3' fill='white'/%3E%3Crect x='8' y='15' width='16' height='3' fill='white'/%3E%3Crect x='8' y='21' width='9' height='3' fill='%230D9488'/%3E%3C/svg%3E" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400..800&family=Inter:wght@400..800&family=Manrope:wght@400..800&family=DM+Sans:opsz,wght@9..40,400..700&family=Space+Grotesk:wght@500..700&family=JetBrains+Mono:wght@400..600&family=DM+Mono:wght@400;500&display=swap"
-    />
-    <script>
-      (function () {
-        try {
-          var ids = ["cobalt", "obsidian", "pine", "graphite"];
-          var q = new URLSearchParams(location.search).get("theme");
-          var t = q && ids.indexOf(q.toLowerCase()) >= 0 ? q.toLowerCase() : localStorage.getItem("sf-theme");
-          if (t && ids.indexOf(t) >= 0) document.documentElement.setAttribute("data-theme", t);
-        } catch (e) {}
-      })();
-    </script>
-    <script type="module" crossorigin src="/airclean-preview/site/assets/index-CpgjgjlV.js"></script>
-    <link rel="stylesheet" crossorigin href="/airclean-preview/site/assets/index-CpkCZlCQ.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400..700&family=DM+Sans:opsz,wght@9..40,400..700&family=JetBrains+Mono:wght@400..600&display=swap" />
+    <script type="module" crossorigin src="/airclean-preview/site/assets/index-3IonWfnu.js"></script>
+    <link rel="stylesheet" crossorigin href="/airclean-preview/site/assets/index-DnT8I9vm.css">
   </head>
   <body>
-    <a class="skip" href="#main">Skip to content</a>
-
-    <header class="nav" id="top">
-      <div class="nav__inner wrap">
-        <a class="brand" href="#top" aria-label="Stayfold home">
-          <span class="brand__mark" aria-hidden="true"><svg viewBox="0 0 32 32"><rect width="32" height="32" rx="9" /><path d="M10 11.5h12M10 16h8M10 20.5h12" /></svg></span>
-          <span class="brand__word">stayfold</span>
-        </a>
-        <nav class="nav__links" aria-label="Sections">
-          <a href="#platform">Platform</a>
-          <a href="#modules">Modules</a>
-          <a href="#custom">Custom Build</a>
-          <a href="#integrations">Integrations</a>
-          <a href="#how">How It Works</a>
+    <a class="skip" href="#product">Skip to the product index</a>
+    <header class="top">
+      <div class="wrap top__in">
+        <a class="mark" href="#" aria-label="Stayfold home">stayfold</a>
+        <nav class="top__nav" aria-label="Sections">
+          <a href="#product">Product</a>
+          <a href="#custom">Custom build</a>
+          <a href="#map">Full map</a>
         </nav>
-        <div class="nav__actions">
-          <div class="theme-pill" role="radiogroup" aria-label="Theme" data-theme-switcher></div>
-          <a class="btn btn--primary btn--sm" data-demo="/" href="https://analysis-maker.github.io/airclean-preview/themes/?theme=cobalt">Launch Live Demo</a>
-        </div>
+        <a class="btn" data-demo="/" href="https://analysis-maker.github.io/airclean-preview/themes/?theme=graphite">Open live demo <span aria-hidden="true">→</span></a>
       </div>
     </header>
 
-    <main id="main">
-      <!-- HERO -->
-      <section class="hero" id="platform">
-        <div class="hero__glow" aria-hidden="true"></div>
-        <div class="wrap hero__grid">
-          <div class="hero__copy">
-            <p class="eyebrow"><span class="dot"></span> AI operations for short-term rental managers</p>
-            <h1>The AI operations platform <span class="accent-text">custom-built</span> around your portfolio.</h1>
-            <p class="lede">
-              Guest messaging, AI training, a 24/7 voice receptionist, turnovers, pricing, payments, reporting and owner growth in one dashboard,
-              shaped to your team's rules and connected to the booking channels and tools you already run.
-            </p>
-            <div class="hero__ctas">
-              <a class="btn btn--primary btn--lg" data-demo="/" href="https://analysis-maker.github.io/airclean-preview/themes/?theme=cobalt">Explore Live Dashboard <span aria-hidden="true">→</span></a>
-              <a class="btn btn--ghost btn--lg" href="#modules">See Every Module</a>
-            </div>
-            <ul class="hero__facts" aria-label="At a glance">
-              <li><strong>9</strong><span>core modules</span></li>
-              <li><strong>35</strong><span>dashboard screens</span></li>
-              <li><strong>Any</strong><span>channel or PMS</span></li>
-            </ul>
+    <main>
+      <section class="open wrap" aria-labelledby="h-open">
+        <p class="runner"><span>Operations software for short-term rental managers</span><span>50–500 homes</span><span class="runner__live"><i aria-hidden="true"></i>Live demo, sample data</span></p>
+        <div class="open__top">
+          <h1 id="h-open" class="open__h">Property operations software, built around how you actually run.</h1>
+          <nav class="contents" aria-label="Modules">
+            <p class="label">Contents</p>
+            <ol id="contents"></ol>
+          </nav>
+        </div>
+        <div class="open__split">
+          <p class="open__lede">
+            Stayfold runs your guest inbox, AI reply training, a voice receptionist, turnovers, pricing checks, payment receipting and reporting as one system.
+            We wire it to the booking channels and PMS you already pay for, and set it up around your rules instead of ours.
+          </p>
+          <div class="open__act">
+            <a class="btn btn--lg" data-demo="/" href="https://analysis-maker.github.io/airclean-preview/themes/?theme=graphite">Open live demo <span aria-hidden="true">→</span></a>
+            <a class="quiet" href="#map">See all <span data-screen-count>35</span> screens ↓</a>
           </div>
+        </div>
 
-          <div class="mock" aria-label="Interactive preview of the dashboard (sample data)">
-            <div class="mock__chrome">
-              <span class="mock__dots" aria-hidden="true"><i></i><i></i><i></i></span>
-              <div class="mock__tabs" role="tablist" aria-label="Preview">
-                <button role="tab" aria-selected="true" data-mock-tab="inbox">Inbox</button>
-                <button role="tab" aria-selected="false" data-mock-tab="coach">AI coach</button>
-                <button role="tab" aria-selected="false" data-mock-tab="hub">Ops Hub</button>
-              </div>
-              <span class="mock__live"><span class="pulse"></span>Live demo</span>
-            </div>
-            <div class="mock__body">
-              <aside class="mock__rail" aria-hidden="true">
-                <i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i>
-              </aside>
-              <div class="mock__main">
-                <div class="kpis">
-                  <div class="kpi"><span>Sent with no edits</span><strong class="mono" data-count="61">61%</strong><em class="up">goal 65%</em></div>
-                  <div class="kpi"><span>Median first reply</span><strong class="mono">3m 40s</strong><em class="up">−42% this month</em></div>
-                  <div class="kpi"><span>Turnovers today</span><strong class="mono">14</strong><em>2 need photos</em></div>
-                </div>
+        <figure class="viewer" aria-label="Product screenshots">
+          <div class="viewer__bar" role="tablist" aria-label="Choose a screen" id="viewer-tabs"></div>
+          <div class="viewer__frame" id="viewer-frame"></div>
+          <figcaption class="viewer__cap" id="viewer-cap"></figcaption>
+        </figure>
+      </section>
 
-                <div class="mock__panel" data-mock-panel="inbox">
-                  <div class="thread">
-                    <div class="thread__head"><span class="chip chip--ch">Booking channel</span><span class="muted">Harbour View Loft · arriving Fri</span></div>
-                    <p class="bubble">Hi! Is there parking at the apartment, and can we check in a bit early, around 1pm?</p>
-                    <div class="draft">
-                      <div class="draft__top"><span class="ai-tag">AI draft</span><span class="score"><b class="mono">97</b> confidence</span></div>
-                      <p>Hi Sam, yes, there's one secure car space (bay 12). Early check-in from 1pm is available for this stay as an add-on. Shall I add it for you?</p>
-                      <div class="draft__why"><span>Why: parking fact vetted · early check-in upsell open · no blocked words</span></div>
-                      <div class="draft__btns"><button class="mini mini--ok" type="button">Approve</button><button class="mini" type="button">Edit</button><button class="mini" type="button">Decline</button></div>
-                    </div>
-                  </div>
-                </div>
-
-                <div class="mock__panel" data-mock-panel="coach" hidden>
-                  <div class="coach">
-                    <div class="coach__row"><span>Today's session</span><b class="mono">7 / 10</b></div>
-                    <div class="bar"><i style="width:70%"></i></div>
-                    <ul class="coach__list">
-                      <li><span class="tick ok">✓</span> Check-in instructions <em>unchanged</em></li>
-                      <li><span class="tick mid">~</span> Pet policy <em>light edit</em></li>
-                      <li><span class="tick ok">✓</span> Wi-Fi help <em>unchanged</em></li>
-                      <li><span class="tick wait">•</span> Late checkout request <em>next</em></li>
-                    </ul>
-                    <div class="grad"><span class="ai-tag">Ready to graduate</span> Directions &amp; parking · 86% unchanged for 2 weeks</div>
-                  </div>
-                </div>
-
-                <div class="mock__panel" data-mock-panel="hub" hidden>
-                  <div class="hubmini">
-                    <div class="switchrow"><span>Master switch</span><span class="sw on" aria-hidden="true"></span></div>
-                    <div class="switchrow"><span>Guest replies</span><span class="sw on" aria-hidden="true"></span></div>
-                    <div class="switchrow"><span>Broadcasts</span><span class="sw" aria-hidden="true"></span><em>held for approval</em></div>
-                    <div class="switchrow"><span>Rate pushes</span><span class="sw" aria-hidden="true"></span><em>dry-run</em></div>
-                    <div class="hubmini__foot"><span class="chip">3 awaiting four-eyes</span><span class="chip">Inbox SLA on target</span></div>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <p class="mock__note">Sample data. Click through the tabs, or open the full live dashboard.</p>
+      <section class="sec wrap" id="custom" aria-labelledby="h-custom">
+        <div class="sec__head">
+          <p class="sec__no">§ 01</p>
+          <h2 id="h-custom" class="sec__h">The core is the same for everyone. The wiring is yours.</h2>
+        </div>
+        <div class="premise">
+          <div class="premise__text">
+            <p class="premise__big">Most rental software is built for the average operator. At 200 homes you are not average.</p>
+            <p>You have your own approval rules, your own cleaners and trades, owners who ring on a Sunday night, and a PMS you are not about to leave. Off-the-shelf tools ask you to bend all of that to fit their screens.</p>
+            <p>Stayfold goes the other way. Each deployment is configured for one company: which messages the AI may send on its own and how sure it has to be, who signs off a price change, what your staffed hours are, and which channels and systems it talks to. When something about your business doesn't fit a setting, we build it.</p>
+          </div>
+          <div class="matrix">
+            <p class="matrix__title"><span>Integration matrix</span><span>per client</span></p>
+            <table>
+              <thead><tr><th scope="col">Ref</th><th scope="col">Layer</th><th scope="col">Typical systems</th></tr></thead>
+              <tbody id="stack"></tbody>
+            </table>
+            <p class="matrix__foot">Not on the list? If it has an API, a webhook or an export, it can be wired in.</p>
           </div>
         </div>
       </section>
 
-      <!-- WHY / CUSTOM -->
-      <section class="section" id="custom">
-        <div class="wrap">
-          <div class="section__head">
-            <p class="eyebrow">The custom-built difference</p>
-            <h2>Most platforms make you fit their software. Stayfold is built to fit you.</h2>
-            <p class="sub">Every client gets the same proven core, configured and extended around how your business actually runs: your channels, your systems, your rules, your brand voice.</p>
-          </div>
-          <div class="compare">
-            <div class="compare__col compare__col--off">
-              <h3>Off-the-shelf tools</h3>
-              <ul>
-                <li>One workflow for every company, whether it fits or not</li>
-                <li>Only the integrations on their list</li>
-                <li>Generic AI that never learns your voice</li>
-                <li>Safety settings bolted on later, if at all</li>
-                <li>Another login, another place to check</li>
-              </ul>
-            </div>
-            <div class="compare__col compare__col--on">
-              <h3>Stayfold, custom-built</h3>
-              <ul>
-                <li>Your rules, categories, roles and hours set as configuration, not workarounds</li>
-                <li>Connected to whatever booking channels, PMS and tools you already use</li>
-                <li>AI trained daily by your own team, on your own conversations</li>
-                <li>Approvals, dry-run, four-eyes and data masking from day one</li>
-                <li>One dashboard for guests, operations, revenue and owners</li>
-              </ul>
-            </div>
-          </div>
-          <div class="pillars">
-            <div class="pillar"><span class="pillar__icon" data-icon="sliders"></span><h3>Your rules</h3><p>Confidence floors, always-a-person topics, staffed hours, financial year and follow-up cadences, all set per client.</p></div>
-            <div class="pillar"><span class="pillar__icon" data-icon="plug"></span><h3>Your stack</h3><p>One connector model for channels, PMS, email, phone and payments. If it has an API, a feed or an export, we connect it.</p></div>
-            <div class="pillar"><span class="pillar__icon" data-icon="shield"></span><h3>Your guardrails</h3><p>Nothing sends, charges or changes prices until you switch it on, and every AI decision is in the audit log.</p></div>
-          </div>
+      <section class="sec wrap" id="product" aria-labelledby="h-product">
+        <div class="sec__head">
+          <p class="sec__no">§ 02</p>
+          <h2 id="h-product" class="sec__h">Nine modules. Open any of them.</h2>
+          <p class="sec__aside">Each row is a working part of the live demo. The detail says what it does, what stops it doing the wrong thing, and where to click to see it.</p>
         </div>
+        <ol class="ledger" id="ledger"></ol>
       </section>
 
-      <!-- INTEGRATIONS -->
-      <section class="section section--tint" id="integrations">
-        <div class="wrap">
-          <div class="section__head">
-            <p class="eyebrow">Any channel, any PMS, any stack</p>
-            <h2>Keep the tools you trust. Stayfold connects them.</h2>
-            <p class="sub">Connections are built for each client during onboarding, so you never switch systems to switch on AI.</p>
-          </div>
-          <div class="integ" data-integrations></div>
-          <p class="fine">Product names are trademarks of their owners and are listed to show the kinds of systems we connect to for clients. They don't imply endorsement or partnership.</p>
+      <section class="sec wrap" id="safety" aria-labelledby="h-safety">
+        <div class="sec__head">
+          <p class="sec__no">§ 03</p>
+          <h2 id="h-safety" class="sec__h">The AI earns its autonomy, one category at a time.</h2>
         </div>
+        <ol class="strip">
+          <li><b>10</b><span>real conversations reviewed by your team each day, picked at random and weighted to the weak spots</span></li>
+          <li><b>80%</b><span>sent unchanged for two full weeks before a single category may go automatic, with a manager's OK</span></li>
+          <li><b>65%</b><span>of all guest messages sent with no edits at all: the target the whole loop is measured against</span></li>
+        </ol>
+        <dl class="spec" id="guardrails"></dl>
       </section>
 
-      <!-- MODULES -->
-      <section class="section" id="modules">
-        <div class="wrap">
-          <div class="section__head">
-            <p class="eyebrow">Every module, explained</p>
-            <h2>One platform. Nine modules. Every screen, live.</h2>
-            <p class="sub">Choose a module to see what it does, why it matters and what's inside, then jump straight into that part of the live dashboard.</p>
-          </div>
-          <div class="filters" role="toolbar" aria-label="Filter modules" data-filters></div>
-          <div class="explorer">
-            <div class="explorer__list" role="tablist" aria-label="Modules" aria-orientation="vertical" data-module-list></div>
-            <article class="explorer__panel" role="tabpanel" tabindex="0" data-module-panel aria-live="polite"></article>
-          </div>
-
-          <div class="map" id="screens">
-            <div class="map__head">
-              <h3>The complete dashboard map</h3>
-              <p>Every screen in the sidebar, in order. Each one opens in the live demo.</p>
-            </div>
-            <div class="map__grid" data-screen-map></div>
-          </div>
+      <section class="sec wrap" id="map" aria-labelledby="h-map">
+        <div class="sec__head">
+          <p class="sec__no">§ 04</p>
+          <h2 id="h-map" class="sec__h">Every screen, in sidebar order.</h2>
+          <p class="sec__aside"><span data-screen-count>35</span> screens. Each one opens in the live demo.</p>
         </div>
-      </section>
-
-      <!-- AI LOOP -->
-      <section class="section section--dark" id="how">
-        <div class="wrap">
-          <div class="section__head">
-            <p class="eyebrow">How the AI learns, safely</p>
-            <h2>An AI that earns its autonomy, one category at a time.</h2>
-            <p class="sub">Your team trains it for a few minutes a day. It only goes hands-free where the numbers prove it's ready, and only when a manager says yes.</p>
-          </div>
-          <ol class="loop">
-            <li class="loop__step">
-              <span class="loop__n mono">01</span>
-              <h3>Daily training session</h3>
-              <p>Ten real conversations picked at random each day, weighted to the weakest categories. A weekly review adds fresh ones, never repeats.</p>
-            </li>
-            <li class="loop__step">
-              <span class="loop__n mono">02</span>
-              <h3>Every edit captured</h3>
-              <p>"This is how I'd reply" or an edit. Each change is diffed, typed and scored, and confidence is recalibrated every week.</p>
-            </li>
-            <li class="loop__step">
-              <span class="loop__n mono">03</span>
-              <h3>Graduation to autopilot</h3>
-              <p>A category goes automatic after 80% unchanged for two full weeks, with a manager's OK, climbing towards 65%+ of guest messages sent with zero edits.</p>
-            </li>
-          </ol>
-          <div class="goal">
-            <div class="goal__copy">
-              <span class="muted">Guest messages sent with no edits (sample)</span>
-              <div class="goal__nums"><strong class="mono" data-goal-now>0%</strong><span>→</span><strong class="mono">65%+</strong></div>
-            </div>
-            <div class="goal__track" aria-hidden="true"><i data-goal-bar></i><b style="left:65%"></b></div>
-          </div>
-          <div class="switches" data-switches>
-            <button type="button" class="switch" aria-pressed="true"><span class="sw on"></span><span><b>Master kill switch</b><em>Stops every AI send at once</em></span></button>
-            <button type="button" class="switch" aria-pressed="true"><span class="sw on"></span><span><b>Per-category approvals</b><em>Each kind of action switched on separately</em></span></button>
-            <button type="button" class="switch" aria-pressed="true"><span class="sw on"></span><span><b>Personal data masking</b><em>Names, phones and emails masked before learning</em></span></button>
-            <button type="button" class="switch" aria-pressed="true"><span class="sw on"></span><span><b>Dry-run &amp; four-eyes</b><em>Test first, and a second person signs off</em></span></button>
-          </div>
-          <p class="fine fine--dark">Codes, Wi-Fi passwords and card details are never sent by the AI or stored for training.</p>
-        </div>
-      </section>
-
-      <!-- ONBOARDING -->
-      <section class="section" id="onboarding">
-        <div class="wrap">
-          <div class="section__head">
-            <p class="eyebrow">How custom onboarding works</p>
-            <h2>From your stack to live, in three steps.</h2>
-          </div>
-          <ol class="steps">
-            <li><span class="steps__n">1</span><h3>Map your stack &amp; rules</h3><p>We walk through your channels, PMS, inboxes, phone, cleaning and finance tools, plus the rules your team already follows, and turn them into configuration.</p></li>
-            <li><span class="steps__n">2</span><h3>Custom-build &amp; connect</h3><p>We connect your booking channels and systems, shape the modules you need around your workflows, and load your homes, knowledge and brand voice.</p></li>
-            <li><span class="steps__n">3</span><h3>Train the AI &amp; go live</h3><p>Your team runs daily coach sessions while everything stays in draft. Categories go live one by one, with the safety switches on.</p></li>
-          </ol>
-        </div>
-      </section>
-
-      <!-- CTA -->
-      <section class="cta">
-        <div class="wrap cta__inner">
-          <div>
-            <h2>See Stayfold in action.</h2>
-            <p>Open the live dashboard with sample homes, guests and bookings.</p>
-          </div>
-          <div class="cta__btns">
-            <a class="btn btn--light btn--lg" data-demo="/" href="https://analysis-maker.github.io/airclean-preview/themes/?theme=cobalt">Launch Live Dashboard <span aria-hidden="true">→</span></a>
-            <a class="btn btn--outline-light btn--lg" href="#modules">Browse modules</a>
-          </div>
-        </div>
+        <div class="dir" id="directory"></div>
       </section>
     </main>
 
-    <footer class="foot">
-      <div class="wrap foot__inner">
-        <div class="foot__brand">
-          <a class="brand" href="#top"><span class="brand__mark" aria-hidden="true"><svg viewBox="0 0 32 32"><rect width="32" height="32" rx="9" /><path d="M10 11.5h12M10 16h8M10 20.5h12" /></svg></span><span class="brand__word">stayfold</span></a>
-          <p>AI operations for short-term rental and holiday-home managers. Custom-built for each client.</p>
-        </div>
-        <div class="foot__cols">
-          <div><h4>Platform</h4><a href="#modules">Modules</a><a href="#screens">Dashboard map</a><a href="#how">AI &amp; safety</a></div>
-          <div><h4>Company</h4><a href="#custom">Custom build</a><a href="#integrations">Integrations</a><a href="#onboarding">Onboarding</a></div>
-          <div><h4>Demo</h4><a data-demo="/" href="https://analysis-maker.github.io/airclean-preview/themes/?theme=cobalt">Live dashboard</a><a data-demo="/coach" href="https://analysis-maker.github.io/airclean-preview/themes/?theme=cobalt#/coach">AI coach</a><a data-demo="/hub" href="https://analysis-maker.github.io/airclean-preview/themes/?theme=cobalt#/hub">Ops Hub</a></div>
-        </div>
+    <footer class="wrap">
+      <div class="foot">
+      <p class="foot__line">Want to see how Stayfold would look wired into your portfolio?</p>
+      <a class="btn btn--lg" data-demo="/" href="https://analysis-maker.github.io/airclean-preview/themes/?theme=graphite">Open live demo <span aria-hidden="true">→</span></a>
+      <div class="foot__legal">
+        <span>stayfold</span>
+        <span>Every name, home and figure in the demo and screenshots is invented sample data.</span>
+        <span>Nothing in the demo sends, charges or posts.</span>
       </div>
-      <div class="wrap foot__base"><span>© <span data-year>2026</span> Stayfold</span><span>The demo runs entirely on sample data.</span></div>
+      </div>
     </footer>
-
   </body>
 </html>
