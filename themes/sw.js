@@ -1,7 +1,7 @@
 /* Stayfold service worker. Network-first, same-origin GET only, scoped to this build's folder.
    It never touches cross-origin requests (Supabase, APIs), so no data responses are cached. */
-const CACHE = "stayfold-shell-v1";
-const SHELL = ["./", "./manifest.webmanifest", "./favicon.svg", "./icon-192.png"];
+const CACHE = "stayfold-shell-v2-graphite"; // bumped so the old cached Folio icons are dropped
+const SHELL = ["./", "./manifest.webmanifest?v=graphite", "./favicon.svg?v=graphite", "./icon-192.png?v=graphite"];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).catch(() => {}).then(() => self.skipWaiting()));
