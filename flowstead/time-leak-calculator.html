@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Time leak calculator · Flowstead</title>
+<meta name="description" content="A free calculator for small businesses: estimate hours spent on customer messages and calls, and what a cautious share of that routine work is worth. Nothing is stored or sent.">
+<link rel="canonical" href="https://flowstead.co.uk/time-leak-calculator.html">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="favicon-180x180.png">
+<meta name="theme-color" content="#111113">
+<link rel="preload" href="fonts/SpaceGrotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/DMSans.woff2" as="font" type="font/woff2" crossorigin>
+
+<!-- Google Consent Mode v2: denied until the visitor accepts -->
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('consent','default',{ad_storage:'denied',analytics_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',functionality_storage:'granted',security_storage:'granted',wait_for_update:500});
+try{if(localStorage.getItem('fs_consent')==='granted'){gtag('consent','update',{ad_storage:'granted',analytics_storage:'granted',ad_user_data:'granted',ad_personalization:'granted'});}}catch(e){}
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-0T3JKN5LSL"></script>
+<script>gtag('js',new Date());gtag('config','G-0T3JKN5LSL');</script>
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top" id="top">
+  <div class="wrap top__in">
+    <a class="mark" href="./" aria-label="Flowstead home"><i aria-hidden="true"></i>flowstead</a>
+    <button class="top__menu" type="button" aria-expanded="false" aria-controls="top-nav">Menu</button>
+    <nav class="top__nav" id="top-nav" aria-label="Main">
+      <a href="./#demo">Demo</a>
+      <a href="./#what">What it does</a>
+      <a href="./#who">Who it's for</a>
+      <a href="./#pricing">Pricing</a>
+      <a href="./#case">Case study</a>
+      <a href="time-leak-calculator.html" aria-current="page">Calculator</a>
+    </nav>
+    <a class="top__tel" href="tel:+447782243875" aria-label="Call the Maya demo line on 07782 243875">Demo line 07782 243875</a>
+    <a class="btn" href="./#audit">Book a 20-min audit <span aria-hidden="true">→</span></a>
+  </div>
+</header>
+<main id="main">
+  <section class="doc wrap" aria-labelledby="h-doc">
+    <p class="runner"><span>Free tool</span><span>Runs in your browser · nothing stored or sent</span></p>
+    <h1 class="doc__h" id="h-doc">Time leak calculator</h1>
+    <p class="doc__lede">A rough picture of the customer messages and calls your team handles by hand, and what comes back if a cautious share of the routine work is handled automatically. "Bookings" can be jobs, appointments or enquiries.</p>
+    <div class="grid doc__body calc">
+      <form class="calc__in" id="tl-form">
+        <label class="field field--num" for="tl-bookings"><span class="field__top"><span>Bookings, jobs or appointments per month</span></span><input id="tl-bookings" type="number" min="0" step="1" value="40" inputmode="decimal"></label>
+        <label class="field field--num" for="tl-threads"><span class="field__top"><span>Message threads per booking<small>Step 0.5</small></span></span><input id="tl-threads" type="number" min="0" step="0.5" value="2" inputmode="decimal"></label>
+        <label class="field field--num" for="tl-mins"><span class="field__top"><span>Minutes per thread</span></span><input id="tl-mins" type="number" min="0" step="1" value="8" inputmode="decimal"></label>
+        <label class="field field--num" for="tl-calls"><span class="field__top"><span>Calls per week</span></span><input id="tl-calls" type="number" min="0" step="1" value="20" inputmode="decimal"></label>
+        <label class="field field--num" for="tl-callmins"><span class="field__top"><span>Minutes per call, including notes</span></span><input id="tl-callmins" type="number" min="0" step="1" value="5" inputmode="decimal"></label>
+        <label class="field field--num" for="tl-rate"><span class="field__top"><span>Cost of an hour of staff time (£)<small>Placeholder: change this</small></span></span><input id="tl-rate" type="number" min="0" step="1" value="15" inputmode="decimal"></label>
+        <div class="field">
+          <label class="field__top" for="tl-share"><span>Share of routine work handled automatically</span><output id="tl-share-out" for="tl-share">40%</output></label>
+          <input id="tl-share" type="range" min="10" max="60" step="5" value="40">
+        </div>
+      </form>
+      <div class="calc__out">
+        <p class="label" style="margin-bottom:11px">Each month</p>
+        <div class="readout" aria-live="polite">
+          <div><small>Message hours</small><b id="tl-msg">10.7 h</b></div>
+          <div><small>Call hours</small><b id="tl-call">7.2 h</b></div>
+          <div><small>Hours of admin</small><b id="tl-admin">17.9 h</b></div>
+          <div class="is-key"><small>Hours back</small><b id="tl-back">7.2 h</b></div>
+          <div><small>Worth per month</small><b id="tl-month">£107</b></div>
+          <div><small>Worth per year</small><b id="tl-year">£1,288</b></div>
+          <div><small>Working days back</small><b id="tl-days">0.95</b></div>
+        </div>
+        <p class="calc__note">Working days use a 7.5-hour day. Hours to one decimal place; pounds rounded to the nearest pound.</p>
+        <div class="calc__more"><a class="btn btn--lg" href="https://calendly.com/thegingerbtc/free-audit" target="_blank" rel="noopener">Book a free 20-minute audit <span aria-hidden="true">→</span></a><a class="quiet" href="./#pricing">See pricing</a></div>
+      </div>
+    </div>
+    <div class="grid" style="margin-top:clamp(50px,6.3vw,86.5px)">
+      <div class="prose">
+        <h2><span class="mono">01</span>How the sums work</h2>
+        <ul class="formulas">
+          <li>Message hours per month = bookings × threads × minutes ÷ 60</li>
+          <li>Call hours per month = calls per week × 4.33 × minutes ÷ 60</li>
+          <li>Hours back = (message hours + call hours) × share handled automatically</li>
+          <li>£ per month = hours back × hourly cost</li>
+          <li>£ per year = £ per month × 12</li>
+          <li>Working days = hours back ÷ 7.5</li>
+        </ul>
+        <h2><span class="mono">02</span>Why 40%</h2>
+        <p>In one live inbox at a holiday-rental manager, about 47% of guest emails now close with no human, and 10,000+ have been handled automatically. The default here is set lower, at 40%, to stay cautious.</p>
+        <h2><span class="mono">03</span>What's left out</h2>
+        <p>Set-up and running costs, and time spent checking drafts, aren't included. Complaints, damage and refunds still go to a person.</p>
+      </div>
+    </div>
+  </section>
+</main>
+<section class="bridge" aria-label="Stayfold">
+  <div class="wrap">
+    <a href="https://analysis-maker.github.io/airclean-preview/site/">
+      <span class="label">Bigger operation</span>
+      <span class="bridge__h">Running 20+ holiday homes, serviced apartments, or a boutique hotel?<small>Stayfold is the full operations platform: inbox, AI training, phone cover, turnovers, pricing and reporting in one system.</small></span>
+      <span class="bridge__go">See Stayfold →</span>
+    </a>
+  </div>
+</section>
+<footer class="foot">
+  <div class="wrap grid foot__in">
+    <div class="foot__brand">
+      <a class="mark" href="./"><i aria-hidden="true"></i>flowstead</a>
+      <p>AI phone receptionist and inbox automation, built around your business. Run by Ian McDermott in the United Kingdom.</p>
+    </div>
+    <nav aria-label="Footer">
+      <a href="./#demo">Maya demo</a>
+      <a href="./#pricing">Pricing</a>
+      <a href="./#audit">Free audit</a>
+      <a href="time-leak-calculator.html">Time leak calculator</a>
+      <a href="checklist.pdf" download>Checklist (PDF)</a>
+      <a href="https://analysis-maker.github.io/airclean-preview/site/">Stayfold →</a>
+      <a href="mailto:hello@flowstead.co.uk">hello@flowstead.co.uk</a>
+      <a href="terms.html">Terms</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
+    <p class="foot__fine"><span>© 2026 Flowstead · Ian McDermott · United Kingdom</span><span>Demo line 07782 243875</span></p>
+  </div>
+</footer>
+<div id="fs-consent" class="consent" hidden>
+  <p>Flowstead uses cookies to measure traffic. Accept to help improve the site, or decline. It works either way.</p>
+  <div><button type="button" id="fs-decline" class="btn btn--line">Decline</button><button type="button" id="fs-accept" class="btn">Accept</button></div>
+</div>
+<script src="main.js" defer></script>
+</body>
+</html>
