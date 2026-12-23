@@ -308,8 +308,6 @@ input[type=range]:focus-visible::-webkit-slider-thumb { background: var(--accent
 .prose ul li::before { content: "\2013"; position: absolute; left: 0; color: var(--muted); font-family: var(--mono); }
 .prose strong { color: var(--ink); font-weight: 500; }
 .prose a { text-underline-offset: 3px; text-decoration-color: var(--rule-strong); }
-.draft-note { margin-top: 21.5px; border: 1px solid var(--ink); border-radius: 2px; padding: 12.5px 14.5px; font-size: 12.5px; color: var(--ink); display: flex; gap: 11px; align-items: baseline; max-width: 68ch; }
-.draft-note .mono { font-size: 10px; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); white-space: nowrap; }
 .formulas { margin-top: 12.5px; border-top: 1px solid var(--rule); font: 500 12px/1.5 var(--mono); }
 .formulas li { padding: 9px 0; border-bottom: 1px solid var(--rule); color: var(--ink-2); }
 
